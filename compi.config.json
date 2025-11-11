@@ -1,0 +1,21 @@
+{
+  "tools": {
+    "maven_cli": {
+      "active": true
+    },
+    "attlasian": {
+      "config": {
+        "url": "https://compi.atlassian.net",
+        "default_project": "Compi"
+      },
+      "active": true
+    },
+    "maven": {
+      "active": true,
+      "config": {}
+    }
+  },
+  "llm": {
+    "models": {}
+  }
+}
