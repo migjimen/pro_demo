@@ -63,4 +63,12 @@ public class CustomerController {
             return fullName;
         }
     }
+
+    /**
+     * Endpoint to render the welcome screen.
+     */
+    @GetMapping("/welcome")
+    public String showWelcomePage() {
+        return "welcome";
+    }
 }
